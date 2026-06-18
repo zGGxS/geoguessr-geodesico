@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GeoGuessr Geodésico</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<h1>🌍 GeoGuessr Geodésico</h1>
+<p id="status"></p>
+<div class="container">
+<div class="panel">
+<h2>Pistas</h2>
+<p id="hint"></p>
+<button onclick="nextHint()">Próxima pista (-10)</button>
+<input id="city" placeholder="Cidade">
+<button onclick="submitGuess()">Enviar</button>
+<div id="result"></div>
+</div>
+<div id="map"></div>
+</div>
+<script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
